@@ -44,6 +44,6 @@ export const projectData = [
       "MySQL",
       "TailwindCSS",
     ],
-    link: "#",
+    link: "https://qa-avaa-hris.certicode.net/",
   },
 ];

@@ -5,7 +5,7 @@ export default function Hero() {
 
       <h1>
         Building practical <span className="accent">web applications</span>
-        <br />
+        <br className="hero-line-break" />
         and learning through every project.
       </h1>
 

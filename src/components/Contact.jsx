@@ -48,7 +48,7 @@ export default function Contact() {
   };
 
   return (
-    <section className="section" id="contact">
+    <section className="section reveal" id="contact">
       <SectionTitle
         eyebrow="CONTACT"
         title="Let’s build something useful"

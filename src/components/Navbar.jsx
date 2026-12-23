@@ -6,7 +6,7 @@ export default function Navbar({ darkMode, onToggle }) {
 
   useEffect(() => {
     const handleResize = () => {
-      if (window.innerWidth > 720) {
+      if (window.innerWidth > 768) {
         setMenuOpen(false);
       }
     };

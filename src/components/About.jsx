@@ -3,7 +3,7 @@ import { aboutContent } from "../data/siteData";
 
 export default function About() {
   return (
-    <section className="section" id="about">
+    <section className="section reveal" id="about">
       <SectionTitle
         eyebrow={aboutContent.eyebrow}
         title={aboutContent.title}

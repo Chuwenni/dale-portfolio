@@ -3,7 +3,7 @@ import { stackItems } from "../data/siteData";
 
 export default function TechStack() {
   return (
-    <section className="section" id="stack">
+    <section className="section reveal" id="stack">
       <SectionTitle
         eyebrow="TECHNOLOGIES"
         title="My current stack"
