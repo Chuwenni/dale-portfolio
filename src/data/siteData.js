@@ -30,7 +30,8 @@ export const aboutContent = {
 
 export const contactDetails = [
   { label: "Email", value: "christiandaledechavez4@gmail.com", href: "mailto:christiandaledechavez4@gmail.com" },
-  { label: "UpWork", value: "Hire Me in Upwork!", href: "https://www.upwork.com/freelancers/~0180f1c889c871eeb9?mp_source=share"}
+  { label: "UpWork", value: "Hire Me in Upwork!", href: "https://www.upwork.com/freelancers/~0180f1c889c871eeb9?mp_source=share" },
+  { label: "Jobstreet", value: "View my profile on Jobstreet", href: "https://ph.jobstreet.com/profiles/christiandale-dechavez-SsC9q3MgMJ" }
 ];
 
 export const projectData = [
